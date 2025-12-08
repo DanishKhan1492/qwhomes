@@ -38,3 +38,16 @@ out/
 
 ### Kotlin ###
 .kotlin
+
+# Frontend
+frontend/dist
+frontend/node_modules
+frontend/dist-ssr
+frontend/logs
+frontend/*.local
+frontend/*.log
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+frontend/lerna-debug.log*
